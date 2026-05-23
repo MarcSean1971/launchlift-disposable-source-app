@@ -6,7 +6,14 @@
   "scripts": {
     "build": "vite build"
   },
-  "dependencies": {},
+  "dependencies": {
+    "@capacitor/android": "^8.3.4",
+    "@capacitor/camera": "^8.2.0",
+    "@capacitor/cli": "^8.3.4",
+    "@capacitor/core": "^8.3.4",
+    "@capacitor/network": "^8.0.1",
+    "@capacitor/push-notifications": "^8.1.1"
+  },
   "devDependencies": {
     "vite": "^6.0.7"
   }
