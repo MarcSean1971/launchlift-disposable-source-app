@@ -1,0 +1,25 @@
+{
+  "jobId": "22252fbd-d28b-44cd-951c-4c3b10de4e30",
+  "projectId": "b9150f79-219e-433d-b9f2-50821ab0bc92",
+  "sourceUrl": "https://example.com",
+  "appName": "LaunchLift Live Test",
+  "packageName": "app.launchlift.livetest",
+  "versionName": "1.0.1779533567",
+  "versionCode": 1779533567,
+  "launchMode": "Closed beta",
+  "releaseFiles": "signed",
+  "nativeCapabilities": [
+    "push",
+    "camera",
+    "network"
+  ],
+  "featureLabels": [
+    "Login",
+    "Payments",
+    "Push notifications"
+  ],
+  "pushEvents": [
+    "Important account update"
+  ],
+  "generatedAt": "2026-05-23T10:53:48.154Z"
+}
